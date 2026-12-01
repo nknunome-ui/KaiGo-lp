@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KaiGo（カイゴ）｜外国人介護スタッフのための日本語学習アプリ</title>
-<meta name="description" content="KaiGoは、施設の事故報告書やマニュアルからAIが4言語の問題を作り、外国人介護スタッフが例文で毎日少しずつ日本語を覚える学習アプリです。まずは1か月、無料でお試しいただけます。">
-<meta property="og:title" content="KaiGo（カイゴ）｜外国人介護スタッフのための日本語学習アプリ">
+<title>KaiGo｜外国人介護スタッフのための日本語学習アプリ</title>
+<meta name="description" content="KaiGoは、施設の事故報告書やマニュアルからAIが4言語の問題を作り（特許取得）、外国人介護スタッフが例文で毎日少しずつ日本語を覚える学習アプリです。まずは1か月、無料でお試しいただけます。">
+<meta property="og:title" content="KaiGo｜外国人介護スタッフのための日本語学習アプリ">
 <meta property="og:description" content="施設の資料が、そのまま日本語の教材に。外国人介護スタッフの日本語学習を、まずは1か月無料で。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kai-go-lp.vercel.app/">
@@ -254,7 +254,7 @@
   }
 
   /* ── 2026-12 作り直し：強みと無料体験 ── */
-  .trial-badge { display: inline-flex; align-items: center; gap: 8px; background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 800; margin-top: 22px; }
+  .trial-badge { display: inline-flex; align-items: center; gap: 8px; background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 800; margin-top: 10px; }
   .trial-badge b { font-family: "Outfit", "Noto Sans JP", sans-serif; font-size: 18px; }
   .btn-trial { background: #F59E0B; color: #fff; box-shadow: 0 6px 18px rgba(245,158,11,.32); }
   .btn-trial:hover { background: #D97706; transform: translateY(-1px); }
@@ -268,6 +268,12 @@
   .gen-q { background: var(--mint); border-radius: 10px; padding: 8px 10px; color: var(--ink); font-weight: 700; }
   .gen-q small { display: block; color: var(--green-d); font-weight: 500; }
 
+  .patent { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; background: #fff; border: 1.5px solid #CA8A04; color: #854D0E; border-radius: 16px; padding: 5px 14px 5px 6px; font-size: 13px; font-weight: 800; line-height: 1.4; }
+  .patent i { font-style: normal; background: #CA8A04; color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 12px; white-space: nowrap; }
+  .patent small { font-weight: 500; color: #A16207; font-size: 12px; white-space: nowrap; }
+  .hero .patent { margin-top: 22px; }
+  .patent-note { display: flex; align-items: center; gap: 10px; margin-top: 18px; padding: 12px 16px; background: #FEFCE8; border: 1px solid #FDE68A; border-radius: 14px; font-size: 14px; color: #713F12; line-height: 1.7; }
+  .patent-note b { color: #854D0E; }
   .trial-strip { background: linear-gradient(90deg, #FFFBEB, #FEF3C7); border-top: 1px solid #FDE68A; border-bottom: 1px solid #FDE68A; padding: 22px 0; }
   .trial-strip-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
   .trial-strip h2 { font-size: clamp(20px, 2.6vw, 26px); margin: 0; color: #78350F; }
@@ -354,6 +360,7 @@
         <span class="eyebrow">外国人介護スタッフのための日本語学習アプリ</span>
         <h1>施設の資料が、<br>そのまま<span class="nw"><em>日本語の教材</em>に。</span></h1>
         <p class="lead">事故報告書・ヒヤリハット・業務マニュアルを撮影するだけで、AIが<b>あなたの施設の場面</b>の問題を、インドネシア語・ベトナム語・タガログ語・ミャンマー語の訳つきで作ります。スタッフはスマホで、例文を使って毎日少しずつ覚えます。</p>
+        <div class="patent"><i>特許取得</i>資料から問題を作る仕組み<small>特許第7959742号</small></div><br>
         <div class="trial-badge"><b>1か月</b> 無料でお試しいただけます</div>
         <div class="hero-actions">
           <a class="btn btn-trial" href="https://kai-go-signup.vercel.app/">1か月無料で試す</a>
@@ -428,9 +435,10 @@
     <div class="wrap">
       <!-- 強み1：資料から生成 -->
       <div class="strength-hero">
-        <span class="strength-tag">強み 01 ｜ いちばんの特長</span>
+        <span class="strength-tag">強み 01 ｜ いちばんの特長</span> <span class="patent"><i>特許取得</i>特許第7959742号</span>
         <h3>施設の資料から、<br><em>施設だけの問題</em>をAIが作る。</h3>
         <p>市販の教材にはない「うちの施設で実際に起きたこと」「うちの施設のやり方」を、そのまま日本語の学習にできます。事故報告書やヒヤリハットを使えば、同じことをくり返さないための学びにもなります。</p>
+        <div class="patent-note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CA8A04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><div>施設の資料から問題を作るこの仕組みは、<b>特許を取得しています</b>（特許第7959742号）。</div></div>
         <ol class="gen-flow">
           <li><b>資料を撮影・読み込み</b><span>スマホで撮影、またはPDF・画像を選ぶだけ。何ページでも1件にまとめられます。</span></li>
           <li><b>個人情報を仮名にする</b><span>氏名などの候補をAIが見つけて「Aさん」などに置きかえ。施設が確認してから進みます。</span></li>
@@ -617,7 +625,7 @@
           <li>日常会話・介護の言葉・試験対策の全コース</li>
           <li>4言語の翻訳とふりがな</li>
           <li>例文で覚える毎日の学習・復習</li>
-          <li><b>資料からのAI問題作成</b></li>
+          <li><b>資料からのAI問題作成（特許取得）</b></li>
           <li>テスト・お知らせの配信</li>
           <li>学習カレンダー・正答率の分析</li>
           <li>自動のお知らせ（リマインド）</li>
