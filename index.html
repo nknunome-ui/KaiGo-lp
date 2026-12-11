@@ -294,7 +294,10 @@
   .demo-doc .label, .demo-q .label { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 6px; display: block; }
   .demo-doc s { color: #94A3B8; }
   .nw { white-space: nowrap; }
-  .demo-doc .kana { background: #FEF3C7; color: #92400E; border-radius: 4px; padding: 0 4px; font-weight: 700; }
+  /* 言葉の切れ目でだけ改行する（iPhone で単語の途中で折り返さないように） */
+  .w { display: inline-block; }
+  p, li, dd { text-wrap: pretty; }
+  .demo-doc .kana { white-space: nowrap; background: #FEF3C7; color: #92400E; border-radius: 4px; padding: 0 4px; font-weight: 700; }
   .demo-arrow { width: 52px; height: 52px; border-radius: 99px; background: var(--teal); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(13,148,136,.3); }
   .demo-q { background: #fff; border: 1.5px solid var(--teal); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
   .demo-q .qtext { font-weight: 700; font-size: 15px; line-height: 1.7; }
@@ -369,7 +372,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">外国人介護スタッフのための日本語学習アプリ</span>
+        <span class="eyebrow"><span class="w">外国人介護スタッフのための</span><span class="w">日本語学習アプリ</span></span>
         <h1>施設の資料が、<br>そのまま<span class="nw"><em>日本語の教材</em>に。</span></h1>
         <p class="lead">事故報告書・ヒヤリハット・業務マニュアルを撮影するだけで、AIが<b>あなたの施設の場面</b>の問題を、インドネシア語・ベトナム語・タガログ語・ミャンマー語の訳つきで作ります。スタッフはスマホで、例文を使って毎日少しずつ覚えます。</p>
         <div class="patent"><i>特許取得</i>資料から問題を作る仕組み<small>特許第7959742号</small></div><br>
@@ -387,9 +390,9 @@
       <div class="hero-visual" aria-hidden="true">
         <div class="phone phone-b"><img src="assets/app-home-new.webp" alt="" width="640" height="1390"></div>
         <div class="gen-card">
-          <div class="gen-doc"><b>ヒヤリハット報告書（例）</b>夕食のとき、Aさんがお茶でむせた。すぐに食事を止めて、看護師に報告した。</div>
+          <div class="gen-doc"><b>ヒヤリハット報告書（例）</b><span class="w">夕食のとき、</span><span class="w">Aさんが</span><span class="w">お茶でむせた。</span><span class="w">すぐに食事を止めて、</span><span class="w">看護師に報告した。</span></div>
           <div class="gen-arrow">↓ AIが問題に</div>
-          <div class="gen-q">食事中に利用者がむせたら、まず何をしますか？<small>Apa yang pertama dilakukan jika pengguna tersedak saat makan?</small></div>
+          <div class="gen-q"><span class="w">食事中に利用者が</span><span class="w">むせたら、</span><span class="w">まず何をしますか？</span><small>Apa yang pertama dilakukan jika pengguna tersedak saat makan?</small></div>
         </div>
         <div class="float-tag float-2"><span class="dot"></span><div>今日の目標 12 / 20<small>例文で毎日少しずつ</small></div></div>
       </div>
@@ -400,7 +403,7 @@
   <div class="trial-strip">
     <div class="wrap trial-strip-inner">
       <div>
-        <h2>まずは1か月、無料でお試しください。</h2>
+        <h2><span class="w">まずは1か月、</span><span class="w">無料で</span><span class="w">お試しください。</span></h2>
         <p>スタッフ10人まで、すべての機能を使えます。申し込みフォームに入力するだけで始められます。</p>
       </div>
       <a class="btn btn-trial" href="#trial">無料体験の流れを見る</a>
@@ -411,27 +414,27 @@
   <section>
     <div class="wrap center">
       <span class="eyebrow">こんなお困りごとに</span>
-      <h2>外国人スタッフの日本語、<br>施設だけで抱えていませんか。</h2>
+      <h2><span class="w">外国人スタッフの</span><span class="w">日本語、</span><br><span class="w">施設だけで</span><span class="w">抱えていませんか。</span></h2>
     </div>
     <div class="wrap problem-grid">
       <div class="problem">
         <h3>市販の教材が現場に合わない</h3>
-        <p>教科書の日本語と、うちの施設で毎日使う言葉が違う。</p>
+        <p><span class="w">教科書の日本語と、</span><span class="w">うちの施設で</span><span class="w">毎日使う言葉が</span><span class="w">違う。</span></p>
         <div class="arrow">→ 施設の資料から、施設の問題を作れる</div>
       </div>
       <div class="problem">
         <h3>教える時間が取れない</h3>
-        <p>現場は忙しく、日本語を教える時間も人も足りない。</p>
+        <p><span class="w">現場は忙しく、</span><span class="w">日本語を教える</span><span class="w">時間も人も</span><span class="w">足りない。</span></p>
         <div class="arrow">→ スマホで1日10分、自分で学べる</div>
       </div>
       <div class="problem">
         <h3>母国語で説明できない</h3>
-        <p>インドネシア語やベトナム語で教えられる人がいない。</p>
+        <p><span class="w">インドネシア語や</span><span class="w">ベトナム語で</span><span class="w">教えられる人が</span><span class="w">いない。</span></p>
         <div class="arrow">→ 問題も訳も、母国語で確認できる</div>
       </div>
       <div class="problem">
         <h3>学習の様子が見えない</h3>
-        <p>本当に学習しているのか、どこが苦手なのか分からない。</p>
+        <p><span class="w">本当に学習しているのか、</span><span class="w">どこが苦手なのか</span><span class="w">分からない。</span></p>
         <div class="arrow">→ 学習カレンダーと正答率で見える化</div>
       </div>
     </div>
@@ -441,16 +444,16 @@
   <section class="features" id="strength">
     <div class="wrap center">
       <span class="eyebrow">KaiGo の特徴</span>
-      <h2>施設の資料が教材になるから、<br>現場で使える日本語が身につく。</h2>
+      <h2><span class="w">施設の資料が</span><span class="w">教材になるから、</span><br><span class="w">現場で使える</span><span class="w">日本語が</span><span class="w">身につく。</span></h2>
     </div>
 
     <div class="wrap">
       <!-- 特徴1：資料から生成 -->
       <div class="strength-hero">
         <span class="strength-tag">特徴 01 ｜ いちばんの特徴</span> <span class="patent"><i>特許取得</i>特許第7959742号</span>
-        <h3>施設の資料から、<br><em>施設だけの問題</em>をAIが作る。</h3>
+        <h3><span class="w">施設の資料から、</span><br><span class="w"><em>施設だけの問題</em>を</span><span class="w">AIが作る。</span></h3>
         <p>市販の教材にはない「うちの施設で実際に起きたこと」「うちの施設のやり方」を、そのまま日本語の学習にできます。事故報告書やヒヤリハットを使えば、同じことをくり返さないための学びにもなります。</p>
-        <div class="patent-note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CA8A04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><div>施設の資料から問題を作るこの仕組みは、<b>特許を取得しています</b>（特許第7959742号）。</div></div>
+        <div class="patent-note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CA8A04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><div>施設の資料から問題を作るこの仕組みは、<b>特許を取得しています</b><span class="nw">（特許第7959742号）</span>。</div></div>
         <ol class="gen-flow">
           <li><b>資料を撮影・読み込み</b><span>スマホで撮影、またはPDF・画像を選ぶだけ。何ページでも1件にまとめられます。</span></li>
           <li><b>個人情報を仮名にする</b><span>氏名などの候補をAIが見つけて「Aさん」などに置きかえ。施設が確認してから進みます。</span></li>
@@ -459,14 +462,14 @@
         </ol>
         <div class="gen-demo" role="img" aria-label="資料から問題を作る例。ヒヤリハット報告書の文章から、母国語の訳つきの4択問題ができる">
           <div class="demo-doc">
-            <span class="label">読み込んだ資料（例：ヒヤリハット報告書）</span>
+            <span class="label"><span class="w">読み込んだ資料</span><span class="w">（例：ヒヤリハット報告書）</span></span>
             12月3日 夕食時、<s>山田花子</s><span class="kana">Aさん</span>が お茶を飲んだときにむせた。担当の<s>佐藤</s><span class="kana">職員B</span>がすぐに食事を止め、背中をさすり、看護師に報告した。<br>
             <small>→ 名前は AIが見つけて仮名に置きかえ、施設が確認してから送ります</small>
           </div>
           <div class="demo-arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
           <div class="demo-q">
-            <span class="label">できた問題（日本語 N3 ＋ インドネシア語）</span>
-            <div class="qtext">食事中に利用者がむせたとき、まず何をしますか？</div>
+            <span class="label"><span class="w">できた問題</span><span class="w">（日本語 N3 ＋ インドネシア語）</span></span>
+            <div class="qtext"><span class="w">食事中に利用者が</span><span class="w">むせたとき、</span><span class="w">まず何をしますか？</span></div>
             <div class="tr">Apa yang pertama dilakukan jika pengguna tersedak saat makan?</div>
             <ul class="demo-opts">
               <li class="ok">食事を止めて、ようすを見る</li>
@@ -479,7 +482,7 @@
         <p class="demo-caption">※ 画面の例です。実際の問題は、資料の内容と選んだレベル・言語によって変わります。</p>
         <ul class="points">
           <li><b>写真でもPDFでも</b>読み込める</li>
-          <li><b>資料の原文は保存しない</b>（問題だけを保存）</li>
+          <li><span class="w"><b>資料の原文は保存しない</b></span><span class="w">（問題だけを保存）</span></li>
           <li><b>4言語の訳</b>を同時に作成</li>
           <li><b>日本語のレベル</b>を選べる</li>
           <li>作った問題は<b>テストとして配信</b></li>
@@ -492,7 +495,7 @@
       <div class="feature">
         <div class="feature-text">
           <div class="feature-no">特徴 02</div>
-          <h3>例文で覚える、1日10分の学習</h3>
+          <h3><span class="w">例文で覚える、</span><span class="w">1日10分の学習</span></h3>
           <p>アプリを開くと「今日の目標」。介護の場面の例文の空欄に入る言葉を選んで、言葉を使い方ごと覚えます。まちがえた言葉は少しあとにもう一度、覚えた言葉は忘れる前に復習で出ます。3回つづけて正解した言葉は、ひらがなで入力して答えます。</p>
           <ul class="chips">
             <li>今日の目標</li><li>例文の空欄で答える</li><li>忘れる前に復習</li><li>ひらがな入力</li><li>音声つき</li>
@@ -508,7 +511,7 @@
       <div class="feature reverse">
         <div class="feature-text">
           <div class="feature-no">特徴 03</div>
-          <h3>母国語で、ひとりで進められる</h3>
+          <h3><span class="w">母国語で、</span><span class="w">ひとりで進められる</span></h3>
           <p>例文・問題・解説をスタッフの母国語で確認でき、漢字にはふりがなが付きます。日本語に自信がない人も、だれかに聞かずに一人で学べます。日常会話（N4〜N2）、介護の言葉、介護福祉士試験対策のコースもあります。</p>
           <ul class="chips">
             <li>インドネシア語</li><li>ベトナム語</li><li>タガログ語</li><li>ミャンマー語</li><li>ふりがな付き</li><li>試験対策 11分野</li>
@@ -524,7 +527,7 @@
       <div class="feature">
         <div class="feature-text">
           <div class="feature-no">特徴 04</div>
-          <h3>学習の様子が、ひと目で分かる</h3>
+          <h3><span class="w">学習の様子が、</span><span class="w">ひと目で分かる</span></h3>
           <p>学習カレンダーで、誰が・いつ・どのくらい・何を学習したかを日ごとに確認できます。スタッフ別・コース別・レベル別の正答率や、しばらく学習していない人も自動で分かるので、声をかけるきっかけになります。</p>
           <ul class="chips">
             <li>学習カレンダー</li><li>レベル別の正答率</li><li>フォローが必要な人</li>
@@ -540,23 +543,23 @@
     <div class="wrap more">
       <div class="center">
         <span class="eyebrow">その他の機能</span>
-        <h2 class="more-title">毎日の学習と施設の運営を、<br>まとめて支えます。</h2>
+        <h2 class="more-title"><span class="w">毎日の学習と</span><span class="w">施設の運営を、</span><br><span class="w">まとめて支えます。</span></h2>
       </div>
       <h3 class="more-group">スタッフが使う機能</h3>
       <div class="more-grid more-grid-4">
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><h4>試験対策</h4><p>介護福祉士の国家試験を、11分野ごとに練習できます。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span><div><h4>聞いて覚える</h4><p>単語を音声で聞いて、耳から覚えます。</p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><h4>試験対策</h4><p><span class="w">介護福祉士の国家試験を、</span><span class="w">11分野ごとに</span><span class="w">練習できます。</span></p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span><div><h4>聞いて覚える</h4><p><span class="w">単語を音声で聞いて、</span><span class="w">耳から覚えます。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></span><div><h4>4択・カード</h4><p>4択クイズとフラッシュカードで、好きな形でくり返し練習できます。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><div><h4>学習パス</h4><p>決められた順番に、少しずつ進められます。</p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><div><h4>学習パス</h4><p><span class="w">決められた順番に、</span><span class="w">少しずつ</span><span class="w">進められます。</span></p></div></div>
       </div>
       <h3 class="more-group">施設の管理者が使う機能</h3>
       <div class="more-grid">
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><div><h4>AIで問題を作る</h4><p>テーマを入れるだけで、施設のオリジナル問題を作れます（資料がなくても使えます）。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><div><h4>テストとお知らせの配信</h4><p>問題を選んでテストを作り、締切を決めて配信。届いたテストはスタッフのホームのいちばん上に出ます。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg></span><div><h4>開いていない人に自動でお知らせ</h4><p>しばらくアプリを開いていないスタッフに、母国語でプッシュ通知を送ります。</p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><div><h4>テストとお知らせの配信</h4><p><span class="w">問題を選んで</span><span class="w">テストを作り、</span><span class="w">締切を決めて配信。</span><span class="w">届いたテストは</span><span class="w">スタッフのホームの</span><span class="w">いちばん上に</span><span class="w">出ます。</span></p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg></span><div><h4><span class="w">開いていない人に</span><span class="w">自動でお知らせ</span></h4><p><span class="w">しばらくアプリを</span><span class="w">開いていない</span><span class="w">スタッフに、</span><span class="w">母国語で</span><span class="w">プッシュ通知を</span><span class="w">送ります。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 17v-3M12 17v-6M16 17v-2"/></svg></span><div><h4>レポートの出力</h4><p>月ごと・3か月ごとの学習の様子を、PDFのレポートにできます。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span><div><h4>施設の資料をスマホで共有</h4><p>業務マニュアルや生活のルールなどのPDF・画像を、スタッフのアプリに配信できます。</p></div></div>
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/></svg></span><div><h4>使い方のAIチャット</h4><p>管理画面の使い方を、その場でAIに質問できます。</p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span><div><h4><span class="w">施設の資料を</span><span class="w">スマホで共有</span></h4><p>業務マニュアルや生活のルールなどのPDF・画像を、スタッフのアプリに配信できます。</p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/></svg></span><div><h4>使い方のAIチャット</h4><p><span class="w">管理画面の使い方を、</span><span class="w">その場で</span><span class="w">AIに質問できます。</span></p></div></div>
       </div>
     </div>
   </section>
@@ -566,13 +569,13 @@
     <div class="wrap center">
       <span class="eyebrow">無料体験</span>
       <div class="trial-big">1か月 無料</div>
-      <h2>まずは、あなたの施設で試してください。</h2>
+      <h2><span class="w">まずは、</span><span class="w">あなたの施設で</span><span class="w">試してください。</span></h2>
       <p class="lead">資料からの問題作成も含めて、すべての機能をお使いいただけます。体験のあと、続けるかどうかを決めてください。</p>
     </div>
     <ol class="wrap steps trial-steps">
       <li class="step">
         <h3>フォームで申し込む</h3>
-        <p>申し込みページのフォームに、施設名・ご担当者・メールアドレス・スタッフの人数を入力してください（1分ほど）。</p>
+        <p><span class="w">申し込みページの</span><span class="w">フォームに、</span><span class="w">施設名・</span><span class="w">ご担当者・</span><span class="w">メールアドレス・</span><span class="w">スタッフの人数を</span><span class="w">入力してください</span><span class="w">（1分ほど）。</span></p>
       </li>
       <li class="step">
         <h3>登録リンクをお送りします</h3>
@@ -600,7 +603,7 @@
   <section class="pricing" id="pricing">
     <div class="wrap center">
       <span class="eyebrow">料金</span>
-      <h2>スタッフの人数に合わせた、<br>分かりやすい月額料金。</h2>
+      <h2><span class="w">スタッフの人数に</span><span class="w">合わせた、</span><br><span class="w">分かりやすい</span><span class="w">月額料金。</span></h2>
       <p class="lead">どのプランでも、すべての機能をお使いいただけます。<b>はじめの1か月は無料</b>でお試しいただけます。表示はすべて税別です。</p>
     </div>
     <div class="wrap plans">
@@ -642,7 +645,7 @@
           <li>日常会話・介護の言葉・試験対策の全コース</li>
           <li>4言語の翻訳とふりがな</li>
           <li>例文で覚える毎日の学習・復習</li>
-          <li><b>資料からのAI問題作成（特許取得）</b></li>
+          <li><b><span class="w">資料からのAI問題作成</span><span class="w">（特許取得）</span></b></li>
           <li>テスト・お知らせの配信</li>
           <li>学習カレンダー・正答率の分析</li>
           <li>自動のお知らせ（リマインド）</li>
@@ -687,7 +690,7 @@
       </details>
       <details>
         <summary>年間契約とは何ですか？</summary>
-        <p>12か月分をまとめてご契約いただく形です。料金は月額の10か月分となり、月ごとのご契約より2か月分おトクです。</p>
+        <p><span class="w">12か月分を</span><span class="w">まとめて</span><span class="w">ご契約いただく形です。</span><span class="w">料金は</span><span class="w">月額の10か月分となり、</span><span class="w">月ごとのご契約より</span><span class="w">2か月分おトクです。</span></p>
       </details>
       <details>
         <summary>契約とお支払いはどのようになりますか？</summary>
@@ -703,7 +706,7 @@
   <!-- 最後の案内 -->
   <section class="cta">
     <div class="wrap">
-      <h2>まずは1か月、無料でお試しください。</h2>
+      <h2><span class="w">まずは1か月、</span><span class="w">無料で</span><span class="w">お試しください。</span></h2>
       <p class="lead">施設の資料が、スタッフの日本語の教材に変わるのを、ぜひ体験してください。</p>
       <div class="cta-actions">
         <a class="btn btn-trial" href="https://kai-go-signup.vercel.app/">1か月無料で試す</a>
