@@ -363,6 +363,16 @@
     .demo-opts { grid-template-columns: 1fr; }
   }
   .more { margin-top: 96px; }
+  /* 機能の一覧 */
+  .flist { background: var(--bg); }
+  .fl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+  .fl-col { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 20px; }
+  .fl-col h3 { font-size: 17px; font-weight: 900; color: var(--teal-d); margin: 0; }
+  .fl-sub { font-size: 13px; color: var(--muted); margin: 2px 0 12px; }
+  .fl-col ul { list-style: none; margin: 0; padding: 0; }
+  .fl-col li { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; color: var(--sub); line-height: 1.6; padding: 7px 0; border-top: 1px solid #F1F5F9; }
+  .fl-col li svg { flex-shrink: 0; margin-top: 4px; }
+  @media (max-width: 960px) { .fl-grid { grid-template-columns: 1fr; } }
   .more-title { font-size: clamp(22px, 2.8vw, 30px); }
   .more-group { font-size: 15px; font-weight: 800; color: var(--teal-d); margin: 36px 0 12px; display: flex; align-items: center; gap: 10px; }
   .more-group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
@@ -383,6 +393,7 @@
     <a href="#top" class="logo" aria-label="KaiGo トップへ">Kai<span>Go</span></a>
     <nav class="global" aria-label="ページ内の案内">
       <a href="#strength">特徴</a>
+      <a href="#features">機能の一覧</a>
       <a href="#trial">無料体験</a>
       <a href="#pricing">料金</a>
       <a href="#faq">よくある質問</a>
@@ -542,7 +553,7 @@
           <h3><span class="w">母国語で、</span><span class="w">ひとりで進められる</span></h3>
           <p>例文・問題・解説をスタッフの母国語で確認でき、漢字にはふりがなが付きます。日本語に自信がない人も、だれかに聞かずに一人で学べます。日常会話（N4〜N2）、介護の言葉、介護福祉士試験対策のコースもあります。</p>
           <ul class="chips">
-            <li>インドネシア語</li><li>ベトナム語</li><li>タガログ語</li><li>ミャンマー語</li><li>ふりがな付き</li><li>試験対策 11分野</li>
+            <li>インドネシア語</li><li>ベトナム語</li><li>タガログ語</li><li>ミャンマー語</li><li>ふりがな付き</li><li>試験対策 13科目</li>
           </ul>
         </div>
         <div class="duo">
@@ -581,6 +592,22 @@
           <div class="phone"><img src="assets/homework-writing.webp" alt="書き取りの宿題で、紙に書く文と写真を撮るボタンが表示される画面" width="640" height="1390" loading="lazy"></div>
         </div>
       </div>
+      <!-- 特徴6：試験対策 -->
+      <div class="feature">
+        <div class="feature-text">
+          <div class="feature-no">特徴 06</div>
+          <h3><span class="w">介護福祉士の試験まで、</span><span class="w">合格の見込みが分かる</span></h3>
+          <p>本番と同じ13科目・パートA・B・Cで練習できます。「Aさん（80歳）は…」の事例問題や、1つの事例に3問の総合問題もあります。本番と同じ配分・時間の模擬試験（短いミニ模試も）を受けると、パートごと・科目ごとの点数と、0点の科目群がないかが分かります。解いた問題から本番の点数の目安を出すので、スタッフも施設も「あとどのくらいか」が分かります。</p>
+          <p>施設の管理者は、スタッフごとの<b>合格見込み・前回の模擬試験・苦手な科目</b>を一覧で確認でき、苦手な科目のテストをそのまま宿題で出せます。問題は運営が作成し、正解をAIでもう一度確かめています。</p>
+          <ul class="chips">
+            <li>13科目・パート別</li><li>事例問題・総合問題</li><li>模擬試験・ミニ模試</li><li>合格見込み</li><li>まちがえた問題の復習</li><li>漢字ごとのふりがな</li><li>苦手な科目が分かる</li>
+          </ul>
+        </div>
+        <div class="duo">
+          <div class="phone"><img src="assets/exam-home.webp" alt="試験対策のホームに合格見込みとパートごとの正答率が表示される画面" width="640" height="1390" loading="lazy"></div>
+          <div class="phone"><img src="assets/exam-mock-result.webp" alt="模擬試験の結果がパートごと・科目ごとに表示される画面" width="640" height="1390" loading="lazy"></div>
+        </div>
+      </div>
     </div>
 
     <div class="wrap more">
@@ -589,20 +616,22 @@
         <h2 class="more-title"><span class="w">毎日の学習と</span><span class="w">施設の運営を、</span><br><span class="w">まとめて支えます。</span></h2>
       </div>
       <h3 class="more-group">スタッフが使う機能</h3>
-      <div class="more-grid more-grid-4">
-        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div><h4>試験対策</h4><p><span class="w">介護福祉士の国家試験を、</span><span class="w">11分野ごとに</span><span class="w">練習できます。</span></p></div></div>
+      <div class="more-grid">
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span><div><h4>聞いて覚える</h4><p><span class="w">単語を音声で聞いて、</span><span class="w">耳から覚えます。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></span><div><h4>4択・カード</h4><p>4択クイズとフラッシュカードで、好きな形でくり返し練習できます。</p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><div><h4>学習パス</h4><p><span class="w">決められた順番に、</span><span class="w">少しずつ</span><span class="w">進められます。</span></p></div></div>
       </div>
       <h3 class="more-group">施設の管理者が使う機能</h3>
       <div class="more-grid">
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M8 7h8M8 11h6"/></svg></span><div><h4>施設の単語帳</h4><p><span class="w">覚えてほしい言葉を入れると、</span><span class="w">AIが意味・例文・4言語の訳を付けて、</span><span class="w">スタッフの毎日の学習に出します。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><div><h4>AIで問題を作る</h4><p>テーマを入れるだけで、施設のオリジナル問題を作れます（資料がなくても使えます）。</p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><div><h4>お知らせの配信</h4><p><span class="w">スタッフ全員や</span><span class="w">一人ひとりに</span><span class="w">お知らせを送れます。</span><span class="w">プッシュ通知も</span><span class="w">届きます。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a2 2 0 0 0 3.4 0"/></svg></span><div><h4><span class="w">開いていない人に</span><span class="w">自動でお知らせ</span></h4><p><span class="w">しばらくアプリを</span><span class="w">開いていない</span><span class="w">スタッフに、</span><span class="w">母国語で</span><span class="w">プッシュ通知を</span><span class="w">送ります。</span></p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 17v-3M12 17v-6M16 17v-2"/></svg></span><div><h4>レポートの出力</h4><p>月ごと・3か月ごとの学習の様子を、PDFのレポートにできます。</p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></span><div><h4><span class="w">施設の資料を</span><span class="w">スマホで共有</span></h4><p>業務マニュアルや生活のルールなどのPDF・画像を、スタッフのアプリに配信できます。</p></div></div>
         <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/></svg></span><div><h4>使い方のAIチャット</h4><p><span class="w">管理画面の使い方を、</span><span class="w">その場で</span><span class="w">AIに質問できます。</span></p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 5 5.5"/></svg></span><div><h4>管理者は複数人で</h4><p><span class="w">施設長・教育担当・</span><span class="w">フロアリーダーなど、</span><span class="w">管理者を複数人にできます。</span></p></div></div>
+        <div class="more-item"><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></span><div><h4>CSVの書き出し</h4><p><span class="w">学習者の一覧を、</span><span class="w">表計算ソフト用に</span><span class="w">書き出せます。</span></p></div></div>
       </div>
     </div>
   </section>
@@ -640,6 +669,21 @@
     </ul>
     <div class="wrap center" style="margin-top: 30px;">
       <a class="btn btn-trial" href="https://signup.kai-go.jp/">1か月無料で試す（導入相談へ）</a>
+    </div>
+  </section>
+  <!-- 機能の一覧 -->
+  <section class="flist" id="features">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">機能の一覧</span>
+        <h2><span class="w">ひとつのアプリで、</span><span class="w">ここまでできます。</span></h2>
+        <p class="lead">どの料金プランでも、ここにある機能をすべてお使いいただけます。</p>
+      </div>
+      <div class="fl-grid">
+        <div class="fl-col"><h3>スタッフが学ぶ</h3><p class="fl-sub">スマホで、母国語の助けを借りて</p><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>例文の空欄で覚える毎日の学習（1日10・20・30枚）</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>忘れる前に出る自動の復習</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>ひらがな入力・音声</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>インドネシア語・ベトナム語・タガログ語・ミャンマー語の訳</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>漢字のふりがな</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>日常会話（N4〜N2）・介護の言葉のコース</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>介護福祉士の試験対策（13科目・事例問題・総合問題）</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>模擬試験・合格見込み</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>4択・カード・聞いて覚える・学習パス</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>宿題・施設のテスト・施設の資料・お知らせ</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>インストール不要（ホーム画面に追加して使う）</span></li></ul></div>
+        <div class="fl-col"><h3>施設が教材を作る・出す</h3><p class="fl-sub">施設の言葉を、スタッフの教材に</p><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>資料から問題を作る（<b>特許取得</b>）</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>テーマからAIで問題を作る</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>問題は4言語の訳つきで作成・保存前に直せる</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>作った問題は施設のテストとして配信</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>施設の単語帳（意味・例文・訳はAIが作成）</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>宿題：単語・書き取り（写真で提出）・テスト</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>宿題の締切前日に自動でお知らせ</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>業務マニュアル・生活のルールなどの資料の配信</span></li></ul></div>
+        <div class="fl-col"><h3>施設が見守る</h3><p class="fl-sub">学習の様子を見て、声をかける</p><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>学習カレンダー（誰が・いつ・何を）</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>コース別・レベル別・科目別の正答率</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>フォローが必要な人を自動で表示</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>試験対策：合格見込み・苦手な科目</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>お知らせの配信・プッシュ通知</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>開いていない人に母国語で自動のお知らせ</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>月次・四半期のPDFレポート・CSV</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>管理者は複数人・使い方のAIチャット</span></li></ul></div>
+      </div>
     </div>
   </section>
   <!-- 料金 -->
@@ -726,6 +770,10 @@
       <details>
         <summary>どの言語に対応していますか？</summary>
         <p>インドネシア語・ベトナム語・タガログ語（フィリピン）・ミャンマー語に対応しています。日本語だけで学ぶこともでき、漢字にはふりがなが付きます。</p>
+      </details>
+      <details>
+        <summary>介護福祉士の国家試験の対策はできますか？</summary>
+        <p>できます。本番と同じ13科目を、パートA・B・Cに分けて練習できます。事例問題・総合問題もあり、本番と同じ配分・時間の模擬試験（短いミニ模試も）を受けられます。解いた問題から本番の点数の目安（合格見込み）が出て、施設の管理者もスタッフごとの合格見込みと苦手な科目を確認できます。合格を保証するものではありません。</p>
       </details>
       <details>
         <summary>施設からスタッフに宿題を出せますか？</summary>
